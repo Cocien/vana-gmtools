@@ -1,0 +1,5 @@
+.cursor/
+docs-ref/
+__pycache__/
+JOB_*.md
+FIX_*.md

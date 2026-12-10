@@ -1,0 +1,9 @@
+name = "GM Tools"
+version = "1.0.0"
+description = "A window for the server's GM commands: quick actions, an NM list, a browser, pins and history."
+api = 1
+permissions = ["actions"]
+
+[commands.gm]
+help = "Opens or closes the GM tools window."
+args = ""
