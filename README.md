@@ -69,3 +69,12 @@ python3 tools/gen_nms.py --data /path/to/server/data --out mods/gmtools/nm_catal
 ```
 
 The default `--data` path is `../server/data` (an LSB checkout next to this one), or set `LSB_DATA`. The script reads `enums/zone.yaml` for zone ids and each zone's `mobs.yaml` and `zone.yaml`. An NM is a template whose type contains `notorious`. Every spawn id of that template is one row. A level the file leaves out is stored as 0 to 0, which is the server's default. A zone whose `zone.yaml` type is `instanced` is left out: `!spawnmob` there needs the instance you are in. This server does not mark arenas with a zone type. A zone is also left out when every one of its notorious templates includes `battlefield` (Horlais Peak, Waughroon Shrine, and the other battlefields). An open zone that also has an ordinary NM is kept. `--include-instances` puts the left-out zones back. Then `/lua reload gmtools`, or copy the new `nm_catalog.lua` into the installed mod folder and reload.
+
+## License
+
+GM Tools is free software under the [GNU General Public License, version 3](LICENSE).
+
+The command catalogue (`mods/gmtools/catalog.lua`) and the NM list (`mods/gmtools/nm_catalog.lua`) are generated from
+[LandSandBoat](https://github.com/LandSandBoat/server), which is licensed under the GPL v3, so the mod as a whole is
+distributed under the same license. [vana-client](https://github.com/arusiasotto/vana-client), which loads the mod,
+is MIT licensed.
